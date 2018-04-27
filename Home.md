@@ -123,5 +123,5 @@ User requested password authentication.
 Provide the SSH password for user joe: 
 ```
 
-You're first prompted for the `root` password and then for the ssh password for `joe`.
+You're first prompted for the `root` password and then for the ssh password for `joe`. Again, in this example because `--password` was specified you are also prompted for the password for `joe`, if `--password` had been left off, you would only be prompted for the `root` password.
 
